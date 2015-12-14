@@ -16,11 +16,11 @@ Manipulando los datos.
     TRUNCATE se utiliza cuando quieres vaciar (o borrar) todos los datos de la plantilla. 
 
 Para añadir multiples claves principales
-ALTER - CAMBIAMOS EN CAMPAÑA
-BORRAMOS LA CLAVE PRINCIPAL Y AÑADIMOS UNA CLAVE PRINCIPAL PARA LOS 3 
-ALTER TABLE `CAMPAÑA`
-  DROP PRIMARY KEY,
-   ADD PRIMARY KEY(
-     `DNI`,
-     `DNI_CLIENTE`,
-     `ID`);
+	ALTER - CAMBIAMOS EN CAMPAÑA
+	BORRAMOS LA CLAVE PRINCIPAL Y AÑADIMOS UNA CLAVE PRINCIPAL PARA LOS 3 
+	ALTER TABLE `CAMPAÑA`
+  		DROP PRIMARY KEY,
+   			ADD PRIMARY KEY(
+    			 `DNI`,
+    			 `DNI_CLIENTE`,
+   			 `ID`);
